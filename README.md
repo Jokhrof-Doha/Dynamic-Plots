@@ -1,6 +1,6 @@
 # Dynamic plots in R
 
-A presentation on interactive and animated graphics in R, prepared by Group 4 at ISRT, University of Dhaka for R-Fest.
+A presentation on interactive and animated graphics in R, given by Group 4 at the R Programming Fest 2024 at ISRT, University of Dhaka, on 27 January 2024.
 
 ![Animated plot from the presentation](large-plot-out-1.gif)
 
